@@ -1,0 +1,36 @@
+{
+  "name": "dept-of-scrapyard-robotics/pwm-fan-control",
+  "description": "A Laravel package for controlling PWM-controlled fans.",
+  "type": "library",
+  "version": "0.2.0",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "ext-pwm": "*"
+  },
+  "require-dev": {
+    "pestphp/pest": "^4.1",
+    "mockery/mockery": "^1.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "DeptOfScrapyardRobotics\\PWM\\Fans\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "scripts": {
+    "test": "pest",
+    "test:quiet": "pest --quiet",
+    "test:coverage": "pest --coverage"
+  },
+  "minimum-stability": "stable"
+}
